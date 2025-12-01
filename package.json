@@ -1,0 +1,17 @@
+{
+  "name": "parser-brands",
+  "version": "1.0.0",
+  "description": "Parser for brands with Cloudflare protection",
+  "main": "parser.js",
+  "type": "module",
+  "scripts": {
+    "start": "node parser.js"
+  },
+  "keywords": ["parser", "puppeteer", "cloudflare"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "24.31.0"
+  }
+}
+
